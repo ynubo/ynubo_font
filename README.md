@@ -41,3 +41,27 @@
 * **Windows:** выделите все файлы, ПКМ -> «Установить» (или «Установить для всех пользователей»).
 
 * **macOS:** откройте файлы через «Книгу шрифтов» и нажмите «Установить».
+
+
+# YnuboCustom Font
+
+Кастомный моноширинный шрифт на базе Iosevka с уникальными засечками, квадратными точками и поддержкой Extended-начертаний. Создан для комфортного кодинга.
+
+---
+
+## 📸 Внешний вид (Previews)
+
+| Обычное начертание (Regular / Upright) | Курсив (Italic) |
+| :---: | :---: |
+| ![Regular Preview](./docs/images/regular-preview.png) | ![Italic Preview](./docs/images/italic-preview.png) |
+
+| Extended (Regular) | Extended (Italic) |
+| :---: | :---: |
+| ![Extended Preview](./docs/images/extended-preview.png) | ![Extended Italic Preview](./docs/images/extended-italic-preview.png) |
+
+---
+
+## ✨ Особенности
+- **Дизайн:** Кастомные засечки (serifed/motion), строгие квадратные точки (`tittle = "square"`).
+- **Варианты:** Полный набор из 8 начертаний (Regular, Bold, Extended и их Italics).
+- **Кириллица:** Тщательно выверенные кириллические символы.
