@@ -8,11 +8,11 @@
 
 | Обычное начертание (Regular / Upright) |
 | :---: |
-| ![Regular Preview](./docs/images/regular-preview.png) |
+| ![Regular Preview](./docs/images/regular-preview.jpg) |
 
 | Extended (Regular) | Extended (Bold) |
 | :---: | :---: |
-| ![Extended Preview](./docs/images/extended-preview.png) | ![Extended Bold Preview](./docs/images/extended-bold-preview.png) |
+| ![Extended Preview](./docs/images/extended-preview.jpg) | ![Extended Bold Preview](./docs/images/extended-bold-preview.jpg) |
 
 ---
 
